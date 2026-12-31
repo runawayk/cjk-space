@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "cjk-space"
+version = "0.1.0"
+description = "给中文与英文/数字之间补上空格的小工具"
+readme = "README.md"
+requires-python = ">=3.8"
+license = { text = "MIT" }
+authors = [{ name = "runawayk" }]
+keywords = ["cjk", "markdown", "typography", "chinese", "cli"]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "License :: OSI Approved :: MIT License",
+  "Operating System :: OS Independent",
+]
+
+[project.scripts]
+cjk-space = "cjk_space.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/runawayk/cjk-space"
+
+[tool.setuptools]
+packages = ["cjk_space"]
