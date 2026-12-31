@@ -1,5 +1,7 @@
 # 空格娘 · cjk-space
 
+[![tests](https://github.com/runawayk/cjk-space/actions/workflows/tests.yml/badge.svg)](https://github.com/runawayk/cjk-space/actions/workflows/tests.yml)
+
 给中文和英文、数字之间补上空格的小工具。中文排版里，中英文之间留一点空隙会好读很多，但手动敲空格太累——交给空格娘吧。
 
 **处理前**
@@ -78,7 +80,7 @@ print(format_text("使用Python写入"))
 
 不会处理：
 
-- 行内代码：`` `git push` ``、`` ``中文abc`` ``
+- 行内代码：`git push`、`中文abc`
 - 围栏代码块：` ``` ` 或 `~~~` 包起来的内容（未闭合时，后面全部原样保留）
 - URL：`https://example.com/中文abc`
 - HTML 标签及属性、HTML 注释：`<span title="中文abc">`
